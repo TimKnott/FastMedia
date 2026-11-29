@@ -310,6 +310,11 @@ const STATIC_ROUTES: RouteSeo[] = [
     ogImage: OG_IMG,
     changefreq: "monthly",
     priority: "0.8",
+    contentBlocks: [
+      "FastMedia.Pro prepares itemised proposals for new websites, redesigns, online shops, booking systems, and video or content projects. Describe your business and the pages or features you need.",
+      "The form asks for the project type, budget, and preferred timeline. You can also share your current website and explain the project in your own words. FastMedia.Pro says it sends a written quote within one working day, with no obligation.",
+      "For an initial estimate, use the website calculator before submitting your request. It gives you a starting point for discussing the likely scope; a tailored quote can account for the details of your project.",
+    ],
   },
   {
     path: "/install",
@@ -333,6 +338,11 @@ const STATIC_ROUTES: RouteSeo[] = [
     ogImage: OG_IMG,
     changefreq: "monthly",
     priority: "0.6",
+    contentBlocks: [
+      "Tereza Nováková is FastMedia.Pro's web consultant and business manager. The page describes how she guides tradespeople and small businesses through website features, design, and strategy.",
+      "Businesses can contact Tereza about a new website, redesign, online shop, booking system, or another project. The enquiry form collects project details and offers options to request a callback or select a time in its calendar.",
+      "The page says enquiries go directly to Tereza and that she usually replies within 24 hours. Visitors can also use the website calculator to prepare an initial scope and price breakdown.",
+    ],
   },
 ];
 
