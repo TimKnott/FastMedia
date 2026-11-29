@@ -228,6 +228,7 @@ const STATIC_ROUTES: RouteSeo[] = [
     contentBlocks: [
       "FastMedia Academy publishes short, practical courses for Czech business owners: how to plan a website, what to brief a designer, how to measure results, and how the EU creative voucher system works in practice.",
       "The grant course explains eligibility, the 85% support rate capped at 150,000 CZK, the required documents and how to describe a project so assessors approve it. Every course is currently free.",
+      "Courses are written in plain language for self-paced study, with practical guidance and forms business owners can revisit as they plan a project. The course catalogue shows the lessons currently available.",
     ],
   },
   {
@@ -310,6 +311,11 @@ const STATIC_ROUTES: RouteSeo[] = [
     ogImage: OG_IMG,
     changefreq: "monthly",
     priority: "0.8",
+    contentBlocks: [
+      "FastMedia.Pro prepares itemised proposals for new websites, redesigns, online shops, booking systems, and video or content projects. Describe your business and the pages or features you need.",
+      "The form asks for the project type, budget, and preferred timeline. You can also share your current website and explain the project in your own words. FastMedia.Pro says it sends a written quote within one working day, with no obligation.",
+      "For an initial estimate, use the website calculator before submitting your request. It gives you a starting point for discussing the likely scope; a tailored quote can account for the details of your project.",
+    ],
   },
   {
     path: "/install",
@@ -333,6 +339,11 @@ const STATIC_ROUTES: RouteSeo[] = [
     ogImage: OG_IMG,
     changefreq: "monthly",
     priority: "0.6",
+    contentBlocks: [
+      "Tereza Nováková is FastMedia.Pro's web consultant and business manager. The page describes how she guides tradespeople and small businesses through website features, design, and strategy.",
+      "Businesses can contact Tereza about a new website, redesign, online shop, booking system, or another project. The enquiry form collects project details and offers options to request a callback or select a time in its calendar.",
+      "The page says enquiries go directly to Tereza and that she usually replies within 24 hours. Visitors can also use the website calculator to prepare an initial scope and price breakdown.",
+    ],
   },
 ];
 
