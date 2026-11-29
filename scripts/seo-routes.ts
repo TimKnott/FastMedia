@@ -228,6 +228,7 @@ const STATIC_ROUTES: RouteSeo[] = [
     contentBlocks: [
       "FastMedia Academy publishes short, practical courses for Czech business owners: how to plan a website, what to brief a designer, how to measure results, and how the EU creative voucher system works in practice.",
       "The grant course explains eligibility, the 85% support rate capped at 150,000 CZK, the required documents and how to describe a project so assessors approve it. Every course is currently free.",
+      "Courses are written in plain language for self-paced study, with practical guidance and forms business owners can revisit as they plan a project. The course catalogue shows the lessons currently available.",
     ],
   },
   {
