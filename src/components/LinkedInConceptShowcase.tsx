@@ -1,66 +1,54 @@
-import { Building2, CalendarDays, ChartNoAxesCombined, Database, Globe2, MapPinned, Search, Users, Workflow, ShoppingCart, Truck, GraduationCap, ClipboardList, Mail, BriefcaseBusiness, Stethoscope, Package, BookOpen, Sparkles, Clock3 } from 'lucide-react';
+import { useId, useState } from 'react';
+import { Maximize2 } from 'lucide-react';
 
-type Example = {
-  slug: string;
-  name: string;
-  brand: string;
-  description: string;
-  subPages: string[];
-  modules?: string[];
-};
-type Props = { example: Example; imageSrc?: string };
+type Concept = { slug: string; brand: string; name: string; subPages: string[] };
+type Frame = [number, number, number, number];
 
-const icons = [MapPinned, Users, Database, CalendarDays, ChartNoAxesCombined, Search, ShoppingCart, Truck, GraduationCap, ClipboardList, Mail, BriefcaseBusiness, Stethoscope, Package, BookOpen, Sparkles, Globe2, Workflow, Clock3, Building2];
+function Crop({ src, frame, label }: { src: string; frame: Frame; label: string }) {
+  return <svg viewBox={frame.join(' ')} role="img" aria-label={label} className="fm-screen-crop"
+    style={{ aspectRatio: frame[2] + ' / ' + frame[3] }}>
+    <image href={src} width="1920" height="900" />
+  </svg>;
+}
 
-export default function LinkedInConceptShowcase({ example, imageSrc }: Props) {
-  const modules = (example.modules ?? [...example.subPages, 'Customer records', 'Connected systems']).slice(0, 4);
-  const MainIcon = icons[icons.findIndex((_, i) => i === (example.slug.length % icons.length))] ?? Globe2;
-  return (
-    <div className="overflow-hidden rounded-2xl border border-slate-200 bg-[#07182b] p-3 shadow-[0_18px_50px_-24px_rgba(2,12,27,.7)] sm:p-4">
-      <div className="mb-3 flex items-center justify-between gap-2 text-[11px] font-semibold tracking-wide text-slate-200 sm:text-xs">
-        <span className="inline-flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-cyan-400" />{example.brand}</span>
-        <span className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-slate-300">Illustrative system preview</span>
+export default function LinkedInConceptShowcase({ example }: { example: Concept }) {
+  const [detail, setDetail] = useState<number | null>(null);
+  const titleId = useId();
+  const [actualSize, setActualSize] = useState(false);
+  const src = '/linkedin-styles/' + example.slug + '-studio.webp';
+  const labels = ['Homepage', ...example.subPages];
+  const rows = example.subPages.length === 6 ? [53, 332, 611] : [161, 494];
+  const frames: Frame[] = [[460, 140, 1000, 572], ...example.subPages.map((_, i): Frame =>
+    [i % 2 ? 1488 : 38, rows[Math.floor(i / 2)], 394, 234])];
+  const chosen = detail ?? 0;
+  const label = example.brand + ' · ' + labels[chosen];
+  const select = (i: number | null) => { setActualSize(false); setDetail(i); };
+  const next = (delta: number) => select((chosen + delta + labels.length) % labels.length);
+
+  return <figure className="fm-preview" aria-label={example.brand + ' website preview'}>
+    <div className="fm-board" hidden={detail !== null}>
+      <img src={src} alt={example.brand + ' homepage on a laptop with matching windows for ' + example.subPages.join(', ')}
+        width="1920" height="900" decoding="async" loading="lazy" />
+      {frames.map(([x, y, w, h], i) => <button key={labels[i]} type="button" className="fm-hotspot"
+        aria-label={'Enlarge ' + example.brand + ' ' + labels[i]} onClick={() => select(i)}
+        style={{ left: x / 19.2 + '%', top: y / 9 + '%', width: w / 19.2 + '%', height: h / 9 + '%' }} />)}
+    </div>
+    <div className={'fm-detail' + (detail === null ? ' fm-mobile-detail' : '')}>
+      <div className="fm-detail-bar">
+        <strong id={titleId}>{label}</strong>
+        <a href={src} target="_blank" rel="noopener noreferrer" aria-label={'Open the original ' + example.brand + ' concept image in a new tab'}><Maximize2 size={16} aria-hidden="true" /> Full image</a>
       </div>
-      <div className="grid gap-3 md:grid-cols-[1.25fr_.85fr]">
-        <div className="relative min-h-[220px] overflow-hidden rounded-xl border border-cyan-300/25 bg-gradient-to-br from-[#102e4c] via-[#0b2037] to-[#10142c]">
-          {imageSrc ? (
-            <img src={imageSrc} alt={example.brand + ' website concept preview'} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover object-center" />
-          ) : (
-            <div className="relative flex h-full min-h-[220px] flex-col p-4 text-white sm:p-5">
-              <div className="flex items-center justify-between border-b border-white/15 pb-3 text-[10px] text-slate-200 sm:text-xs">
-                <span className="font-bold tracking-wide">{example.brand}</span><span>Overview　Services　Contact</span>
-              </div>
-              <div className="mt-4 grid flex-1 grid-cols-[1fr_.8fr] gap-3">
-                <div className="flex flex-col justify-center">
-                  <p className="text-[9px] font-semibold uppercase tracking-[.18em] text-cyan-300">Connected digital experience</p>
-                  <h4 className="mt-2 text-lg font-bold leading-tight sm:text-2xl">{example.name}</h4>
-                  <div className="mt-3 h-2 w-4/5 rounded-full bg-white/70" /><div className="mt-2 h-2 w-3/5 rounded-full bg-white/30" />
-                  <div className="mt-4 inline-flex w-fit rounded-full bg-cyan-400 px-3 py-1.5 text-[10px] font-bold text-slate-950">Explore platform</div>
-                </div>
-                <div className="flex flex-col justify-center gap-2">
-                  <div className="rounded-lg border border-white/15 bg-white/10 p-2"><MainIcon className="h-5 w-5 text-cyan-300" /><div className="mt-2 h-1.5 w-4/5 rounded bg-white/60" /><div className="mt-1 h-1.5 w-2/3 rounded bg-white/25" /></div>
-                  <div className="grid grid-cols-3 gap-1"><span className="h-7 rounded bg-cyan-400/20" /><span className="h-7 rounded bg-violet-400/20" /><span className="h-7 rounded bg-emerald-400/20" /></div>
-                </div>
-              </div>
-              <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-2 text-[9px] text-slate-300"><span>Responsive • Integrated • Custom-built</span><span className="flex -space-x-1.5"><i className="h-5 w-5 rounded-full border border-[#07182b] bg-[#70452f]" /><i className="h-5 w-5 rounded-full border border-[#07182b] bg-[#b87952]" /><i className="h-5 w-5 rounded-full border border-[#07182b] bg-[#d6a17b]" /></span></div>
-            </div>
-          )}
-          {imageSrc && <div className="absolute bottom-2 left-2 rounded-full border border-white/20 bg-slate-950/75 px-3 py-1 text-[10px] font-semibold text-white backdrop-blur">Homepage + companion pages</div>}
-        </div>
-        <div className="grid grid-cols-2 gap-2">
-          {modules.map((label, index) => {
-            const Icon = icons[(example.slug.length + index * 3) % icons.length] ?? Workflow;
-            return <div key={label} className="flex min-h-[100px] flex-col justify-between rounded-xl border border-white/10 bg-white/[0.055] p-2.5 text-white sm:min-h-[108px] sm:p-3">
-              <div className="flex items-center justify-between gap-1"><Icon className="h-4 w-4 text-cyan-300" /><span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /></div>
-              <div><p className="text-[10px] font-semibold leading-snug sm:text-xs">{label}</p><div className="mt-2 flex gap-1"><span className="h-1.5 w-1/2 rounded bg-cyan-300/70" /><span className="h-1.5 w-1/4 rounded bg-white/20" /></div></div>
-            </div>;
-          })}
-        </div>
-      </div>
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-[10px] text-slate-300 sm:text-xs">
-        <span className="inline-flex items-center gap-1.5"><Database className="h-3.5 w-3.5 text-cyan-300" /> CRM & data connections</span>
-        <span className="inline-flex items-center gap-1.5"><Workflow className="h-3.5 w-3.5 text-violet-300" /> APIs & automated workflows</span>
+      <div className={'fm-detail-image' + (actualSize ? ' fm-actual-size' : '')} style={actualSize ? { maxWidth: frames[chosen][2] } : undefined} tabIndex={actualSize ? 0 : undefined} aria-label={label}><div style={actualSize ? { width: frames[chosen][2] } : undefined}><Crop src={src} frame={frames[chosen]} label={label} /></div></div>
+      <div className="fm-detail-actions">
+        <button type="button" onClick={() => next(-1)}>Previous screen</button>
+        <button type="button" aria-pressed={actualSize} onClick={() => setActualSize(value => !value)}>{actualSize ? 'Fit screen' : 'Actual size'}</button>
+        <button type="button" className="fm-return" onClick={() => select(null)}>Show whole design</button>
+        <button type="button" onClick={() => next(1)}>Next screen</button>
       </div>
     </div>
-  );
+    <figcaption className="fm-screen-list"><span>View a screen</span>
+      {labels.map((name, i) => <button key={name} type="button" aria-pressed={detail === i}
+        onClick={() => select(i)}>{name}</button>)}
+    </figcaption>
+  </figure>;
 }

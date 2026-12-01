@@ -1,49 +1,60 @@
-import { ArrowRight, Bell, CalendarCheck, CheckCircle2, Database, Mail, MessageSquareText, ShoppingBag, Sparkles, Users, Workflow } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Mail, Workflow, Send, Database, CalendarCheck, ShoppingBag, Users, Bell } from 'lucide-react';
 
 const steps = [
-  { title: 'Enquiry received', detail: 'Website form or email', Icon: MessageSquareText },
-  { title: 'Trigger detected', detail: 'New enquiry event', Icon: Sparkles },
-  { title: 'Instant reply', detail: 'Personalised acknowledgement', Icon: Mail },
-  { title: 'CRM updated', detail: 'Lead and source recorded', Icon: Database },
-  { title: 'Follow-up scheduled', detail: 'Task or appointment reminder', Icon: CalendarCheck },
-  { title: 'Outcome tracked', detail: 'Quote, booking or sale', Icon: CheckCircle2 },
+  { title: 'Enquiry arrives', icon: Mail, detail: 'A customer sends a question, asks for a quote or requests a viewing through your website.' },
+  { title: 'Request is routed', icon: Workflow, detail: 'A rule or AI assistant identifies the service requested and alerts the right member of your team.' },
+  { title: 'Customer gets a reply', icon: Send, detail: 'The customer receives an acknowledgement with the details they sent and the next step.' },
+  { title: 'CRM is updated', icon: Database, detail: 'The enquiry, contact details and assigned owner are recorded together so your team can pick up the conversation.' },
+  { title: 'Follow-up is scheduled', icon: CalendarCheck, detail: 'A reminder prompts the team to follow up. Customers who have opted in can receive relevant updates.' },
+  { title: 'Outcome is recorded', icon: ShoppingBag, detail: 'A confirmed booking, accepted quote or completed order is linked to the original enquiry.' },
 ];
 
 export default function LinkedInWorkflowInfographic() {
-  return (
-    <section aria-labelledby="workflow-title" className="mx-auto max-w-6xl px-5 pb-16 pt-8 sm:px-8">
-      <div className="rounded-3xl border border-slate-200 bg-[#07182b] p-5 text-white shadow-[0_22px_60px_-32px_rgba(2,12,27,.75)] sm:p-8">
-        <style>{`
-          @keyframes workflow-travel { from { transform: translateX(0); opacity: .35; } 45% { opacity: 1; } to { transform: translateX(100%); opacity: .35; } }
-          .workflow-light { animation: workflow-travel 4.8s ease-in-out infinite; }
-          .workflow-light.delay-1 { animation-delay: .8s; }
-          .workflow-light.delay-2 { animation-delay: 1.6s; }
-          .workflow-light.delay-3 { animation-delay: 2.4s; }
-          .workflow-light.delay-4 { animation-delay: 3.2s; }
-          @media (prefers-reduced-motion: reduce) { .workflow-light { animation: none !important; display: none; } }
-        `}</style>
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div><p className="text-xs font-bold uppercase tracking-[.2em] text-cyan-300">Included automation • Example workflow</p><h2 id="workflow-title" className="mt-2 font-display text-2xl font-bold sm:text-3xl">One enquiry. A connected workflow.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">A practical example of how a bespoke website can connect enquiries, AI-assisted actions, your CRM and the next customer step.</p></div>
-          <span className="rounded-full border border-cyan-300/30 bg-cyan-300/10 px-3 py-1.5 text-xs font-semibold text-cyan-200">Triggers → Actions → Outcomes</span>
-        </div>
-        <div className="mt-8 overflow-x-auto pb-2">
-          <div className="flex min-w-[880px] items-start">
-            {steps.map(({title,detail,Icon}, index) => <div key={title} className="flex flex-1 items-start">
-              <div className="flex w-[132px] shrink-0 flex-col items-center text-center">
-                <div className={'flex h-14 w-14 items-center justify-center rounded-2xl border ' + (index === 5 ? 'border-violet-300/60 bg-violet-400/15 text-violet-200' : 'border-cyan-300/45 bg-cyan-300/10 text-cyan-200')}><Icon className="h-6 w-6" strokeWidth={1.7} /></div>
-                <p className="mt-3 text-sm font-bold">{title}</p><p className="mt-1 max-w-[125px] text-xs leading-relaxed text-slate-400">{detail}</p>
-              </div>
-              {index < steps.length - 1 && <div className="relative mt-7 h-px min-w-[22px] flex-1 bg-gradient-to-r from-cyan-300/70 via-cyan-300/35 to-violet-300/60"><span className={'workflow-light absolute -top-[2px] left-0 h-1 w-8 rounded-full bg-cyan-200 shadow-[0_0_12px_3px_rgba(103,232,249,.7)] ' + (index === 1 ? 'delay-1' : index === 2 ? 'delay-2' : index === 3 ? 'delay-3' : index === 4 ? 'delay-4' : '')} /></div>}
-            </div>)}
-          </div>
-        </div>
-        <div className="mt-5 grid gap-3 border-t border-white/10 pt-5 sm:grid-cols-3">
-          <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[.04] p-3"><Users className="h-5 w-5 text-cyan-300" /><div><p className="text-sm font-semibold">Notify the right team</p><p className="text-xs text-slate-400">Assign and alert the relevant person</p></div></div>
-          <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[.04] p-3"><Bell className="h-5 w-5 text-violet-300" /><div><p className="text-sm font-semibold">Marketing follow-up</p><p className="text-xs text-slate-400">Consent-aware nurture sequence</p></div></div>
-          <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[.04] p-3"><ShoppingBag className="h-5 w-5 text-emerald-300" /><div><p className="text-sm font-semibold">Booking or sale</p><p className="text-xs text-slate-400">Record the outcome and report it</p></div></div>
-        </div>
-        <div className="mt-5 flex items-center gap-2 text-xs text-slate-400"><Workflow className="h-4 w-4 text-cyan-300" />The diagram is fixed; only the progress light moves slowly along the connector lines.</div>
-      </div>
-    </section>
-  );
+  const root = useRef<HTMLElement>(null);
+  const [current, setCurrent] = useState(0);
+  useEffect(() => {
+    const section = root.current;
+    if (!section) return;
+    let frame = 0;
+    function update() {
+      frame = 0;
+      const rect = section!.getBoundingClientRect();
+      if (rect.bottom <= 0 || rect.top >= innerHeight) return;
+      const start = innerHeight * 0.83;
+      const range = Math.max(220, Math.min(rect.height, start - 60));
+      const progress = Math.max(0, Math.min(1, (start - rect.top) / range));
+      const atEnd = document.documentElement.scrollHeight - (scrollY + innerHeight) < 3;
+      setCurrent(atEnd ? steps.length - 1 : Math.round(progress * (steps.length - 1)));
+    }
+    function onScroll() {
+      if (!frame) frame = requestAnimationFrame(update);
+    }
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
+  return <section id="automation" className="fm-flow" ref={root} aria-labelledby="fm-flow-title">
+    <div className="fm-wrap">
+      <p className="fm-eyebrow">Website automation</p>
+      <h2 id="fm-flow-title">What happens after an enquiry?</h2>
+      <p className="fm-flow-intro">Follow one enquiry from the website to your team. Select a step to see how it works.</p>
+      <ol className="fm-flow-steps">
+        {steps.map(({title, icon: Icon}, i) => <li key={title}>
+          <button type="button" className={i === current ? 'fm-active' : ''} aria-pressed={current === i}
+            aria-controls="fm-flow-detail" onClick={() => setCurrent(i)}>
+            <span className="fm-node"><Icon size={28} aria-hidden="true" /></span><span>{title}</span>
+          </button>
+        </li>)}
+      </ol>
+      <div id="fm-flow-detail" className="fm-flow-detail"><strong>{steps[current].title}</strong><p>{steps[current].detail}</p></div>
+      <div className="fm-branches"><span><Users aria-hidden="true" size={17} /> Team notification</span><span><Bell aria-hidden="true" size={17} /> Opt-in marketing follow-up</span></div>
+      <a className="fm-flow-link" href="#enquiry">Discuss your workflow</a>
+    </div>
+  </section>;
 }

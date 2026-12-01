@@ -100,7 +100,7 @@ export default function LinkedInEnquiry({ draft, setDraft }: {
           {draft.styles.map(choice => <li key={choice}><button type="button" className="rounded-full bg-secondary px-3 py-1.5 text-secondary-foreground hover:underline" aria-label={'Remove ' + choice}
             onClick={() => setDraft(current => ({ ...current, styles: current.styles.filter(value => value !== choice) }))}>{choice} ×</button></li>)}
         </ul>}
-        <a href="#examples" className="inline-block py-1 font-medium text-primary underline underline-offset-4">Choose from the examples below ↓</a>
+        <a href="#examples" className="inline-block py-1 font-medium text-primary underline underline-offset-4">Browse the design gallery</a>
       </div>
       <p className="text-sm leading-relaxed text-muted-foreground">
         Your browser can keep your draft here for seven days. FastMedia receives it when you send.{' '}
