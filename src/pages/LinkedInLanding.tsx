@@ -3,11 +3,14 @@ import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight, Check, Mail, Plus } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import LinkedInEnquiry from '@/components/LinkedInEnquiry';
+import LinkedInConceptShowcase from '@/components/LinkedInConceptShowcase';
+import LinkedInWorkflowInfographic from '@/components/LinkedInWorkflowInfographic';
 import { linkedInPage as page } from '@/data/linkedInPage';
 import { examples, galleryCategories, styleAspects } from '@/data/linkedInStyles';
 import { readDraft, saveDraft } from '@/lib/linkedInDraft';
 import brand from '@/assets/logo.jpeg';
 const email = 'support@fastmedia.pro';
+const legacyImageSlugs = new Set(['maker','accountancy','fashion','reception','property','skincare','salon','trade','home','trades','coffee','lessons','architecture','sport','directory','clinic','photo','calculator','flowers','operations']);
 
 export default function LinkedInLanding() {
   const [draft, setDraft] = useState(readDraft);
@@ -51,7 +54,7 @@ export default function LinkedInLanding() {
       </div>
       <section id="examples" aria-labelledby="examples-title" className="mx-auto max-w-6xl scroll-mt-5 px-5 py-12 sm:px-8 sm:py-16">
         <h2 id="examples-title" className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Which style feels like your business?</h2>
-        <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">Explore 20 design concepts. Each shows a homepage and two companion pages. Choose a whole example, or mix the layout, imagery, feel and colours from different designs.</p>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">Explore 35 distinct website and platform concepts. Each showcases a homepage plus the connected screens, workflows and integrations that make the system useful. Choose a whole example, or mix the layout, imagery, feel and colours from different designs.</p>
         <div role="group" aria-label="Filter designs" className="mt-6 flex flex-wrap gap-2">
           {galleryCategories.map(item => <button key={item} type="button" aria-pressed={category === item}
             onClick={() => { setCategory(item); setVisibleCount(6); }}
@@ -66,12 +69,7 @@ export default function LinkedInLanding() {
             }
             return <article key={example.name} className="grid items-center gap-5 py-7 first:pt-0 md:grid-cols-2 md:gap-12">
               <figure className={'min-w-0 ' + (index % 2 ? 'md:order-2' : '')}>
-                <a href={'/linkedin-styles/' + example.slug + '.webp'} target="_blank" rel="noopener noreferrer"
-                  aria-label={'Open the full-size ' + example.name + ' concept in a new tab'}
-                  className="block overflow-hidden rounded-2xl border border-black/10 shadow-sm focus-visible:ring-2 focus-visible:ring-ring">
-                  <img src={'/linkedin-styles/' + example.slug + '.webp'} width="1460" height="860" loading="lazy" decoding="async"
-                    alt={example.brand + ' homepage on a desktop, flanked by ' + example.subPages.join(' and ')} className="h-auto w-full" />
-                </a>
+                <LinkedInConceptShowcase example={example} imageSrc={legacyImageSlugs.has(example.slug) ? '/linkedin-styles/' + example.slug + '.webp' : undefined} />
                 <figcaption className="mt-2 text-sm text-muted-foreground">{example.brand} · {example.subPages.join(' / ')}</figcaption>
               </figure>
               <div className="min-w-0">
@@ -89,7 +87,7 @@ export default function LinkedInLanding() {
                 </div>
                 <div className="mt-3 flex flex-wrap items-center gap-x-6">
                   <a href="#enquiry" onClick={chooseStyle} className="inline-flex min-h-11 items-center gap-1 font-semibold text-primary underline-offset-4 hover:underline">I like this style <ArrowUpRight size={16} aria-hidden="true" /></a>
-                  <a href={'/linkedin-styles/' + example.slug + '.webp'} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm underline underline-offset-4">Enlarge preview</a>
+                  {legacyImageSlugs.has(example.slug) && <a href={'/linkedin-styles/' + example.slug + '.webp'} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm underline underline-offset-4">Enlarge preview</a>}
                 </div>
               </div>
             </article>;
@@ -98,6 +96,7 @@ export default function LinkedInLanding() {
         {visibleCount < filtered.length && <button type="button" className="mb-4 mr-4 min-h-12 rounded-full border border-border px-6 font-semibold hover:bg-secondary" onClick={() => setVisibleCount(count => count + 6)}>Show {Math.min(6, filtered.length - visibleCount)} more designs</button>}
         <a href="#enquiry" className="mt-3 inline-flex min-h-12 items-center gap-3 rounded-full bg-primary px-6 font-semibold text-primary-foreground">Back to my enquiry <ArrowUpRight size={16} aria-hidden="true" /></a>
       </section>
+      <LinkedInWorkflowInfographic />
     </main>
   </>;
 }
