@@ -8,6 +8,7 @@ export function isPublicLanguage(value: unknown): value is PublicLanguage {
 }
 
 export function pathLanguage(path: string): PublicLanguage | undefined {
+  if (path === '/linkedin' || path === '/linkedin/') return 'en';
   const segment = path.split('/')[1];
   return isPublicLanguage(segment) ? segment : undefined;
 }
