@@ -6,7 +6,7 @@ type Frame = [number, number, number, number];
 
 function Crop({ src, frame, label }: { src: string; frame: Frame; label: string }) {
   return <svg viewBox={frame.join(' ')} role="img" aria-label={label} className="fm-screen-crop"
-    style={{ aspectRatio: frame[2] + ' / ' + frame[3] }}>
+    style={{ aspectRatio: frame[2] + ' / ' + frame[3], maxHeight: 'none' }}>
     <image href={src} width="1920" height="900" />
   </svg>;
 }
@@ -38,7 +38,7 @@ export default function LinkedInConceptShowcase({ example }: { example: Concept 
         <strong id={titleId}>{label}</strong>
         <a href={src} target="_blank" rel="noopener noreferrer" aria-label={'Open the original ' + example.brand + ' concept image in a new tab'}><Maximize2 size={16} aria-hidden="true" /> Full image</a>
       </div>
-      <div className={'fm-detail-image' + (actualSize ? ' fm-actual-size' : '')} style={actualSize ? { maxWidth: frames[chosen][2] } : undefined} tabIndex={actualSize ? 0 : undefined} aria-label={label}><div style={actualSize ? { width: frames[chosen][2] } : undefined}><Crop src={src} frame={frames[chosen]} label={label} /></div></div>
+      <div className={'fm-detail-image' + (actualSize ? ' fm-actual-size' : '')} style={{ maxWidth: actualSize || chosen === 0 ? frames[chosen][2] : 640, marginInline: 'auto' }} tabIndex={actualSize ? 0 : undefined} aria-label={label}><div style={actualSize ? { width: frames[chosen][2] } : undefined}><Crop src={src} frame={frames[chosen]} label={label} /></div></div>
       <div className="fm-detail-actions">
         <button type="button" onClick={() => next(-1)}>Previous screen</button>
         <button type="button" aria-pressed={actualSize} onClick={() => setActualSize(value => !value)}>{actualSize ? 'Fit screen' : 'Actual size'}</button>
