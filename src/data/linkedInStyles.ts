@@ -1,5 +1,5 @@
 export const styleAspects = ['Layout', 'Imagery', 'Feel', 'Colour theme'] as const;
-export const galleryCategories = ['All', 'Shops', 'Professional services', 'Bookings & learning', 'Apps & portals'] as const;
+export const galleryCategories = ['All', 'Shops', 'Professional services', 'Bookings & learning', 'Apps & portals', 'Directories & maps', 'Trade & ecommerce', 'Operations & logistics'] as const;
 
 export const examples = [
   {
@@ -55,7 +55,8 @@ export const examples = [
     "subPages": [
       "Property details",
       "Book a viewing"
-    ]
+    ],
+    "modules": ["Property search & map", "Viewing calendar", "Valuation enquiries", "Agent CRM pipeline"]
   },
   {
     "slug": "skincare",
@@ -165,7 +166,8 @@ export const examples = [
     "subPages": [
       "Browse categories",
       "Business profile"
-    ]
+    ],
+    "modules": ["Interactive map search", "Business profiles", "Events calendar", "Directory admin"]
   },
   {
     "slug": "clinic",
@@ -221,6 +223,141 @@ export const examples = [
       "Team tasks",
       "Project overview"
     ]
+  },
+  {
+    "slug": "townsquare",
+    "name": "National business directory",
+    "category": "Directories & maps",
+    "brand": "TownSquare",
+    "description": "A searchable directory connecting residents with local services, venues and organisations. Demonstrates location-based discovery, map results, verified profiles, events, memberships and directory administration.",
+    "subPages": ["Interactive map search", "Business profile"],
+    "modules": ["Map & radius search", "Category directory", "Events calendar", "Listing CRM"]
+  },
+  {
+    "slug": "wholesale",
+    "name": "Wholesale trading portal",
+    "category": "Trade & ecommerce",
+    "brand": "Northstar Trade",
+    "description": "A trade-only ordering experience with supplier catalogues, customer-specific pricing, stock visibility, quote baskets, repeat orders and connections to inventory or ERP systems.",
+    "subPages": ["Trade catalogue", "Customer account"],
+    "modules": ["Supplier catalogue", "Live stock API", "Trade price lists", "Order management"]
+  },
+  {
+    "slug": "marketplace",
+    "name": "Multi-vendor fashion marketplace",
+    "category": "Trade & ecommerce",
+    "brand": "Common Thread",
+    "description": "An editorial-led marketplace with independent sellers, inclusive fashion photography, product variants, seller storefronts, basket and checkout journeys.",
+    "subPages": ["Designer storefronts", "Product details"],
+    "modules": ["Seller profiles", "Product collections", "Size & colour variants", "Orders dashboard"]
+  },
+  {
+    "slug": "autoparts",
+    "name": "Automotive parts finder",
+    "category": "Apps & portals",
+    "brand": "MotorMatch",
+    "description": "A vehicle-first parts catalogue that helps customers identify compatible components by registration, make or model, with supplier stock and pricing connections.",
+    "subPages": ["Vehicle lookup", "Compatible parts"],
+    "modules": ["Vehicle registration", "Parts compatibility", "Supplier stock API", "Quote basket"]
+  },
+  {
+    "slug": "travel",
+    "name": "Travel and tourism platform",
+    "category": "Bookings & learning",
+    "brand": "Atlas & Away",
+    "description": "A destination discovery and booking experience combining searchable places, interactive maps, accommodation, local guides, availability and trip enquiries.",
+    "subPages": ["Explore destinations", "Stay details"],
+    "modules": ["Interactive destination map", "Accommodation search", "Booking calendar", "Travel CRM"]
+  },
+  {
+    "slug": "crm",
+    "name": "CRM and business automation",
+    "category": "Apps & portals",
+    "brand": "RelayFlow",
+    "description": "A connected workspace for customer records, sales pipelines, tasks, reminders, email follow-up, team activity and integrations with existing business systems.",
+    "subPages": ["Sales pipeline", "Customer record"],
+    "modules": ["Contact database", "Pipeline stages", "Workflow triggers", "API connections"]
+  },
+  {
+    "slug": "rental",
+    "name": "Property rental platform",
+    "category": "Professional services",
+    "brand": "KeyNest Living",
+    "description": "A rental platform for tenants and landlords with property availability, applications, viewing requests, document checklists and a management dashboard.",
+    "subPages": ["Available rentals", "Landlord dashboard"],
+    "modules": ["Rental search & map", "Application tracker", "Viewing calendar", "Landlord CRM"]
+  },
+  {
+    "slug": "education",
+    "name": "Online education platform",
+    "category": "Bookings & learning",
+    "brand": "BrightPath Academy",
+    "description": "A learning environment with course discovery, teacher and student accounts, interactive lessons, progress tracking, assessments and completion certificates.",
+    "subPages": ["Course library", "Student progress"],
+    "modules": ["Course catalogue", "Teacher dashboard", "Learning progress", "Certificates"]
+  },
+  {
+    "slug": "construction",
+    "name": "Construction project portal",
+    "category": "Professional services",
+    "brand": "Foundry Build",
+    "description": "A project-led website for construction and trade businesses, with project galleries, service-area enquiries, quote requests and a customer job-status portal.",
+    "subPages": ["Project portfolio", "Request a quote"],
+    "modules": ["Project gallery", "Quote builder", "Job tracker", "Customer CRM"]
+  },
+  {
+    "slug": "health",
+    "name": "Healthcare appointment platform",
+    "category": "Bookings & learning",
+    "brand": "Willow Health",
+    "description": "A professional clinic experience introducing practitioners and services, with appointment requests, opening information, reminders and clear patient contact routes.",
+    "subPages": ["Practitioner profiles", "Appointment booking"],
+    "modules": ["Practitioner directory", "Appointment calendar", "Patient enquiries", "Reminder workflow"]
+  },
+  {
+    "slug": "restaurant",
+    "name": "Restaurant ordering platform",
+    "category": "Shops",
+    "brand": "Saffron Table",
+    "description": "A restaurant website combining menus, online ordering, collection and delivery choices, table reservations, customer accounts and loyalty features.",
+    "subPages": ["Menu & ordering", "Table reservation"],
+    "modules": ["Digital menu", "Order management", "Reservation calendar", "Customer loyalty"]
+  },
+  {
+    "slug": "recruitment",
+    "name": "Recruitment marketplace",
+    "category": "Apps & portals",
+    "brand": "PeopleFoundry",
+    "description": "A two-sided recruitment platform connecting candidates and employers through searchable vacancies, candidate profiles, applications and recruiter pipelines.",
+    "subPages": ["Search vacancies", "Employer workspace"],
+    "modules": ["Job search filters", "Candidate profiles", "Application pipeline", "Employer CRM"]
+  },
+  {
+    "slug": "wellness",
+    "name": "Beauty and wellness platform",
+    "category": "Bookings & learning",
+    "brand": "Mosaic Wellness",
+    "description": "A premium, inclusive beauty and wellness experience with treatment discovery, practitioner profiles, online booking, product sales and customer memberships.",
+    "subPages": ["Treatments", "Book an appointment"],
+    "modules": ["Treatment catalogue", "Practitioner profiles", "Booking calendar", "Membership CRM"]
+  },
+  {
+    "slug": "logistics",
+    "name": "Logistics and distribution portal",
+    "category": "Operations & logistics",
+    "brand": "Routewise Logistics",
+    "description": "A connected customer portal for shipment tracking, delivery status, warehouse visibility, dispatch updates and integrations with inventory or transport systems.",
+    "subPages": ["Track a shipment", "Operations dashboard"],
+    "modules": ["Live shipment map", "Delivery tracking", "Warehouse inventory API", "Customer notifications"]
+  },
+  {
+    "slug": "intelligence",
+    "name": "AI business intelligence dashboard",
+    "category": "Operations & logistics",
+    "brand": "SignalWorks",
+    "description": "A decision-support dashboard bringing sales, marketing, customer and operational data into one view, with scheduled reports and AI-assisted summaries.",
+    "subPages": ["Performance overview", "Insight reports"],
+    "modules": ["Analytics dashboard", "Marketing performance", "CRM data connections", "Scheduled reports"]
   }
 ];
 
