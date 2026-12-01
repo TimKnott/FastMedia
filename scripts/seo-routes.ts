@@ -1,3 +1,4 @@
+import { linkedInPage } from '../src/data/linkedInPage.ts';
 import { wholesalePortal } from '../src/data/wholesalePortal.ts';
 import { seoTitleOverride } from '../src/data/seoTitleOverrides.ts';
 import { fitTitle } from '../src/lib/seoTitle.ts';
@@ -43,6 +44,7 @@ const OG_IMG = "https://media.base44.com/images/public/69df8fa5a94d72ab00654daf/
 export { orgJsonLd };
 
 const STATIC_ROUTES: RouteSeo[] = [
+  { ...linkedInPage, ogImage: OG_IMG },
   wholesalePortal,
   {
     path: '/equestrian', language: 'cs-CZ', title: 'Weby pro stáje a jezdecké podniky | FastMedia.Pro',

@@ -68,6 +68,7 @@ const ServiceLanding = lazy(() => import("./pages/ServiceLanding"));
 const IndustryLanding = lazy(() => import("./pages/IndustryLanding"));
 const EquestrianLanding = lazy(() => import("./pages/EquestrianLanding"));
 const CaseStudies = lazy(() => import("./pages/CaseStudies"));
+const LinkedInLanding = lazy(() => import("./pages/LinkedInLanding"));
 const Launch = lazy(() => import("./pages/Launch"));
 
 // Admin pages (lazy)
@@ -280,6 +281,7 @@ const App = () => (
                     <Route path="/equestrian" element={<EquestrianLanding />} />
                     <Route path="/business" element={<BusinessLanding />} />
                     <Route path="/case-studies" element={<CaseStudies />} />
+                    <Route path="/linkedin" element={<LinkedInLanding />} />
                     <Route path="/launch" element={<Launch />} />
                     <Route path="/pinterest" element={<Pinterest />} />
                     <Route path="/blog" element={<Blog />} />
