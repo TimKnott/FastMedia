@@ -1,0 +1,1615 @@
+{
+  "project": "FastMedia.Pro",
+  "project_id": "faf4a9b8-8a61-403f-9d1f-15d5029793d2",
+  "latest_commit_sha": "160c03f5025d85bf9e33296b72717d31e9aee729",
+  "published": true,
+  "database": {
+    "enabled": true,
+    "stack": "supabase"
+  },
+  "file_count_listed": 400,
+  "manifest_complete": false,
+  "files": [
+    {
+      "path": ".env",
+      "binary": false
+    },
+    {
+      "path": ".env.development",
+      "binary": false
+    },
+    {
+      "path": ".github/workflows/fastmedia-approved-social-image.yml",
+      "binary": false
+    },
+    {
+      "path": ".github/workflows/network-seo.yml",
+      "binary": false
+    },
+    {
+      "path": ".github/workflows/search-release.yml",
+      "binary": false
+    },
+    {
+      "path": ".github/workflows/website-advantage-admin.yml",
+      "binary": false
+    },
+    {
+      "path": ".github/workflows/website-advantage-public-audit.yml",
+      "binary": false
+    },
+    {
+      "path": ".gitignore",
+      "binary": false
+    },
+    {
+      "path": ".lovable/design-system.json",
+      "binary": false
+    },
+    {
+      "path": ".lovable/lead-repository-verification.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/meta.yaml",
+      "binary": false
+    },
+    {
+      "path": ".lovable/north-star/north-star.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/ai-search-visibility-geo-seo-workspace-2026-09-24.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/browse-ai-integration-plan-only-no-build-yet-2026-10-15.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/browse-ai-phase-2-approved-runs-and-safe-lead-imports-2026-10-17.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/cold-email-studio-all-seven-parts-2026-10-30.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/connect-timknott-fastmedia-pro-as-a-mailbox-in-flowlu-2026-09-29.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/czech-default-public-website-2026-09-10.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/email-studio-finish-and-verify-parts-1-4-6-and-7-2026-10-30.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/emails-in-the-back-office-and-the-missing-pages-2026-09-14.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/fastmedia-pro-audit-fixes-six-askwatch-items-wholesale-trade-2026-11-20.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/fastmedia-voice-agent-homepage-publish-2026-09-24.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/fastmedia-widget-shop-phased-scope-and-cost-review-2026-10-17.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/fix-fastmedia-pro-project-not-found-add-the-two-missing-txt-2026-09-09.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/fix-fastmedia-pro-shows-project-not-found-2026-09-09.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/flowlu-lead-pipeline-and-client-dashboard-2026-09-29.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/german-translation-and-search-visibility-fastmedia-2026-10-17.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/global-opportunity-intelligence-workspace-plan-planning-only-2026-11-04.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/grant-support-slider-in-the-ai-calculator-2026-09-09.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/lead-repository-existing-fastmedia-pro-app-2026-11-01.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/make-leads-easy-to-find-and-keep-admin-signed-in-2026-09-29.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/make-the-prospecting-agent-actually-find-leads-2026-09-24.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/move-fastmedia-pro-mailbox-to-google-workspace-2026-09-07.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/myname-co-uk-showcase-hub-for-all-24-projects-2026-10-01.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/one-finder-for-all-three-websites-2026-10-12.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/permanent-inbound-forwarding-and-deliverability-monitoring-2026-09-03.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/plan-get-backlinks-from-your-other-lovable-projects-2026-10-01.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/seo-audit-findings-and-safe-fix-plan-2026-11-04.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/simpler-pricing-one-calculator-packages-as-starting-points-2026-10-03.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/plan/switch-to-www-fastmedia-pro-one-week-reminder-2026-09-25.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/rules/assets.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/rules/components.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/rules/design-tokens.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/rules/library-guidelines.md",
+      "binary": false
+    },
+    {
+      "path": ".lovable/sources.yaml",
+      "binary": false
+    },
+    {
+      "path": ".prewarm",
+      "binary": false
+    },
+    {
+      "path": "AGENTS.md",
+      "binary": false
+    },
+    {
+      "path": "BACKUP_AUDIT_2026-12-06.md",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "binary": false
+    },
+    {
+      "path": "bun.lock",
+      "binary": false
+    },
+    {
+      "path": "bun.lockb",
+      "binary": false
+    },
+    {
+      "path": "components.json",
+      "binary": false
+    },
+    {
+      "path": "config/website-advantage-portfolio.json",
+      "binary": false
+    },
+    {
+      "path": "config/website-advantage-social-image-targets.json",
+      "binary": false
+    },
+    {
+      "path": "docs/SEO_CONTINUATION.md",
+      "binary": false
+    },
+    {
+      "path": "docs/WEBSITE_ADVANTAGE_OPERATIONS.md",
+      "binary": false
+    },
+    {
+      "path": "docs/WEBSITE_ADVANTAGE_RELEASE_EVIDENCE_TEMPLATE.md",
+      "binary": false
+    },
+    {
+      "path": "drizzle.config.ts",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0000_ad_server.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0001_linkedin_story_studio.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0002_calculator_modules_packages_requests.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0003_add_case_study_galleries.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0004_case_study_website_link.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0005_migration.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0006_migration.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0007_migration.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0008_migration.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0009_email_studio.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0010_outreach_videos_storage_policies.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0011_lead_repository_protected_review.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0012_lead_repository_search_and_review_history.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0013_lead_repository_rollback_verification.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0014_lead_repository_suppression_reason_compatibility.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0015_lead_repository_explicit_read_only_grants.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0016_lead_repository_role_boundary_verification.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0017_lead_repository_imported_compliance_evidence.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0018_outreach_serial_worker_and_bounded_wake.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0019_outreach_queue_private_runtime_config.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0020_outreach_queue_rollback_diagnostic.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0021_marketing_permissions_gate.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0022_permission_evidence_and_review_reset.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0023_opportunity_intelligence.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0024_opportunity_import_fix_skip_var.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0025_opportunity_revoke_anon.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0026_opportunity_commercial_scope.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0027_public_quote_assessment_system.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0028_fix_quote_compute_array_appends.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0029_fix_quote_status_volatile.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0030_migration.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/0031_quote_tool_super_admin_only.sql",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0000_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0001_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0002_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0003_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0004_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0005_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0006_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0007_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0008_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0009_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0010_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0011_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0012_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0013_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0014_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0015_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0016_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0017_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0018_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0019_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0020_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0021_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0022_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0023_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0024_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0025_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0026_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0027_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0028_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0029_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0030_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/0031_snapshot.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/migrations/meta/_journal.json",
+      "binary": false
+    },
+    {
+      "path": "drizzle/schema.ts",
+      "binary": false
+    },
+    {
+      "path": "eslint.config.js",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "binary": false
+    },
+    {
+      "path": "package-lock.json",
+      "binary": false
+    },
+    {
+      "path": "package.json",
+      "binary": false
+    },
+    {
+      "path": "postcss.config.js",
+      "binary": false
+    },
+    {
+      "path": "public/2105d77fd4efd018e519384bda4276fe.txt",
+      "binary": false
+    },
+    {
+      "path": "public/ad.js",
+      "binary": false
+    },
+    {
+      "path": "public/apple-touch-icon.png",
+      "binary": true
+    },
+    {
+      "path": "public/case-studies/case-building.jpg",
+      "binary": true
+    },
+    {
+      "path": "public/case-studies/case-eshop.jpg",
+      "binary": true
+    },
+    {
+      "path": "public/case-studies/case-plumbing.jpg",
+      "binary": true
+    },
+    {
+      "path": "public/case-studies/case-salon.jpg",
+      "binary": true
+    },
+    {
+      "path": "public/case-studies/english-ride-with-jitty.pdf",
+      "binary": false
+    },
+    {
+      "path": "public/case-studies/standa-toys.pdf",
+      "binary": false
+    },
+    {
+      "path": "public/checklist_briefing_video_agency.pdf",
+      "binary": false
+    },
+    {
+      "path": "public/checklist_thumbnails_meta_tiktok.pdf",
+      "binary": false
+    },
+    {
+      "path": "public/checklist_tiktok_ads.pdf",
+      "binary": false
+    },
+    {
+      "path": "public/favicon.ico",
+      "binary": true
+    },
+    {
+      "path": "public/favicon.jpeg",
+      "binary": true
+    },
+    {
+      "path": "public/fonts/NotoSans-Bold.ttf",
+      "binary": false
+    },
+    {
+      "path": "public/fonts/NotoSans-Regular.ttf",
+      "binary": false
+    },
+    {
+      "path": "public/googledecc5d7b070e9d20.html",
+      "binary": false
+    },
+    {
+      "path": "public/images/telce-indoor-arena.svg",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/accountancy-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/accountancy.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/architecture-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/architecture.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/atelier-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/autoparts-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/bakery-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/builder-sector.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/builder-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/calculator-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/calculator.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/clinic-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/clinic.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/coffee-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/coffee.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/conservatory-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/construction-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/crm-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/cycles-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/directory-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/directory.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/education-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/fashion-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/fashion.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/florist-cover.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/flowers-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/flowers.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/freight-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/garden-sector.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/garden-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/health-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/home-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/home.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/intelligence-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/kitchen-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/lessons-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/lessons.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/logistics-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/maker-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/maker.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/marketplace-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/mechanic-sector.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/mechanic-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/operations-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/operations.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/photo-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/photo.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/property-sector.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/property-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/property.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/reception-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/reception.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/recruitment-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/rental-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/restaurant-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/roofer-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/salon-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/salon.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/skincare-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/skincare.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/sport-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/sport.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/survey-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/tiler-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/townsquare-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/trade-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/trade.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/trades-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/trades.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/travel-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/wellness-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/linkedin-styles/wholesale-studio.webp",
+      "binary": true
+    },
+    {
+      "path": "public/llms.txt",
+      "binary": false
+    },
+    {
+      "path": "public/maps/fastmedia-world.svg",
+      "binary": true
+    },
+    {
+      "path": "public/og-image.jpg",
+      "binary": true
+    },
+    {
+      "path": "public/placeholder.svg",
+      "binary": true
+    },
+    {
+      "path": "public/pwa-192x192.png",
+      "binary": true
+    },
+    {
+      "path": "public/pwa-512x512.png",
+      "binary": true
+    },
+    {
+      "path": "public/robots.txt",
+      "binary": false
+    },
+    {
+      "path": "public/sitemap.xml",
+      "binary": false
+    },
+    {
+      "path": "public/tim-knott.vcf",
+      "binary": false
+    },
+    {
+      "path": "roadmap.md",
+      "binary": false
+    },
+    {
+      "path": "scripts/audit-network-critical-pages.mjs",
+      "binary": false
+    },
+    {
+      "path": "scripts/audit-network-homepage-schema.mjs",
+      "binary": false
+    },
+    {
+      "path": "scripts/audit-network-seo.mjs",
+      "binary": false
+    },
+    {
+      "path": "scripts/audit-zelenykun-seo.mjs",
+      "binary": false
+    },
+    {
+      "path": "scripts/check-search-release.py",
+      "binary": false
+    },
+    {
+      "path": "scripts/prerender.ts",
+      "binary": false
+    },
+    {
+      "path": "scripts/search-buyer-prompts.json",
+      "binary": false
+    },
+    {
+      "path": "scripts/seo-html.ts",
+      "binary": false
+    },
+    {
+      "path": "scripts/seo-routes.ts",
+      "binary": false
+    },
+    {
+      "path": "scripts/test_website_advantage_discovery_audit.py",
+      "binary": false
+    },
+    {
+      "path": "scripts/test_website_advantage_image_verify.py",
+      "binary": false
+    },
+    {
+      "path": "scripts/test_website_advantage_public_audit.py",
+      "binary": false
+    },
+    {
+      "path": "scripts/verify-live-portfolio-seo.mjs",
+      "binary": false
+    },
+    {
+      "path": "scripts/website_advantage_discovery_audit.py",
+      "binary": false
+    },
+    {
+      "path": "scripts/website_advantage_image_verify.py",
+      "binary": false
+    },
+    {
+      "path": "scripts/website_advantage_public_audit.py",
+      "binary": false
+    },
+    {
+      "path": "seo-integrations/zelenykun/README.md",
+      "binary": false
+    },
+    {
+      "path": "seo-integrations/zelenykun/apply-seo-patch.mjs",
+      "binary": false
+    },
+    {
+      "path": "seo-integrations/zelenykun/llms.txt",
+      "binary": false
+    },
+    {
+      "path": "seo-integrations/zelenykun/product-schema.ts",
+      "binary": false
+    },
+    {
+      "path": "seo-integrations/zelenykun/test-seo-patch.mjs",
+      "binary": false
+    },
+    {
+      "path": "seo-integrations/zelenykun/verify-llms-links.mjs",
+      "binary": false
+    },
+    {
+      "path": "src/App.tsx",
+      "binary": false
+    },
+    {
+      "path": "src/assets/blog/blog-bakery.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-booking-system.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-branding.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-email-marketing.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-florist.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-google-business.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-instant-lead-reply.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-lead-response-time.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-massage.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-mobile-first.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-nail-salon.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-nutritionist.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-pet-grooming.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-photography.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-redesign.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-reviews.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-seo-tips.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-social-media.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-speed.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-virtual-assistant.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-website-trends.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-wedding-planner.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-women-business.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog-yoga.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog1_hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog2_hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/blog3_hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/demo-blog-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/demo-blog-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/demo-blog-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/inline-analytics.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/inline-content-strategy.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/inline-tradesman-digital.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/blog/inline-wireframe.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/business/ecommerce.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/business/hero-business.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/business/leads.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/business/process.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/calculator-preview.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/case-studies/calcurly-finder.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/calcurly-home.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/calcurly-industries.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/calcurly-vehicle-carbon.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/jitty-booking.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/jitty-home.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/jitty-lessons.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/jitty-level-test.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/justice-claim.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/justice-courses.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/justice-directory.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/justice-finder.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/petpedia-forum.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/petpedia-home.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/petpedia-oracle.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/petpedia-trending.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/standa-craft.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/standa-custom.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/standa-home.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/case-studies/standa-tractor.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/equestrian/guest-stay.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/equestrian/hero-trail.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/equestrian/riding-lesson.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/equestrian/stable-courtyard.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-airfryer.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-airpurifier.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-bag.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-bands.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-brushset.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-diffuser.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-espresso.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-facebrush.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-fitnesstracker.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-headphones.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-jacket.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-ledbulb.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-massagegun.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-scarf.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-serum.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-smartwatch.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-sneakers.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-speaker.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-sunglasses.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-tablet.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-treadmill.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-vacuum.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-webcam.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/eshop/product-yogamat.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/fastmedia-launch.mp4.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/launch-rocket.png",
+      "binary": true
+    },
+    {
+      "path": "src/assets/launch-sky-moonlit.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/launch-sky.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/logo.jpeg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/logos/kreativni-cesko.svg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/offer/case-building.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/offer/case-eshop.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/offer/case-plumbing.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/offer/case-salon.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/showcase/buddychip.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/calcurly.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/classifieds.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/expathelp.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/growthreport.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/jitty.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/minibric.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/pinkpony.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/showcase/progenitors.jpg.asset.json",
+      "binary": false
+    },
+    {
+      "path": "src/assets/team/expert-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/expert-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/expert-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/jitka-listanska.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-auto-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-auto-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-auto-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-beauty-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-beauty-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-beauty-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-business-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-business-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-business-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-construction-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-construction-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-construction-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-creative-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-creative-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-creative-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-education-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-education-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-education-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-fitness-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-fitness-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-fitness-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-food-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-food-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-food-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-medical-1.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-medical-2.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/team-medical-3.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/team/tereza-novakova.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/accounting-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/autorepair-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/bakery-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/beautysalon-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/builder-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/carpenter-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/catering-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/childcare-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/cleaning-hero.jpg",
+      "binary": true
+    },
+    {
+      "path": "src/assets/trades/dental-hero.jpg",
+      "binary": true
+    }
+  ],
+  "note": "File manifest only. Source commit is matched to GitHub. Database query API currently reports database possibly inaccessible. This is not a full database or asset export."
+}
